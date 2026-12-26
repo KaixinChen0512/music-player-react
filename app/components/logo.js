@@ -1,7 +1,8 @@
+import createReactClass from 'create-react-class';
 import React from 'react';
 require('./logo.less');
 
-let Logo = React.createClass({
+let Logo = createReactClass({
     render() {
         return (
         	<div className="row components-logo">

@@ -1,3 +1,4 @@
+import createReactClass from 'create-react-class';
 import React from 'react';
 import Progress from '../components/progress';
 import { Link } from 'react-router';
@@ -6,7 +7,7 @@ require('./player.less');
 
 let duration = null;
 
-let Player = React.createClass({
+let Player = createReactClass({
 	componentDidMount() {
 		$("#player").bind($.jPlayer.event.timeupdate, (e) => {
 			duration = e.jPlayer.status.duration;

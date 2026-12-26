@@ -1,7 +1,8 @@
+import createReactClass from 'create-react-class';
 import React from 'react';
 require('./progress.less');
 
-let Progress = React.createClass({
+let Progress = createReactClass({
 	getDefaultProps() {
 		return {
 			barColor: '#2f9842'

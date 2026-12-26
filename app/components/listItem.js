@@ -1,8 +1,9 @@
+import createReactClass from 'create-react-class';
 import React from 'react';
 require('./listitem.less');
 let PubSub = require('pubsub-js');
 
-let ListItem = React.createClass({
+let ListItem = createReactClass({
 	deleteMusic(item, event) {
 		event.stopPropagation();
 		PubSub.publish('DELETE_MUSIC', item);

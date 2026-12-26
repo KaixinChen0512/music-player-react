@@ -8,8 +8,10 @@ git clone git@github.com:KaixinChen0512/music-player-react.git
 
 **安装依赖**
 ```shell
-npm i
+npm ci
 ```
+
+使用 Node.js 22.12 或更新版本。首次测试前运行 `npx playwright install chromium`。执行 `npm test` 可离线验证播放器界面和列表导航。
 
 **开发启动**
 ```shell

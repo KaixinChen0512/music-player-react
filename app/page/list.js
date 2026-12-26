@@ -1,8 +1,9 @@
+import createReactClass from 'create-react-class';
 import React from 'react';
 import { MUSIC_LIST } from '../config/config';
-import ListItem from '../components/listitem';
+import ListItem from '../components/listItem';
 
-let List = React.createClass({
+let List = createReactClass({
     render() {
     	let Items = this.props.musicList.map((item) => {
     		return (

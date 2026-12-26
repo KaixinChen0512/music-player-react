@@ -1,4 +1,5 @@
-import React, { render } from 'react';
+import createReactClass from 'create-react-class';
+import React from 'react';
 import { Router, IndexRoute, Link, Route, browserHistory, hashHistory} from 'react-router';
 import { MUSIC_LIST } from './config/config';
 import { randomRange } from './utils/util';
@@ -9,7 +10,7 @@ import listPage from './page/list';
 import Logo from './components/logo'
 
 
-let App = React.createClass({
+let App = createReactClass({
 	componentDidMount() {
 		$("#player").jPlayer({
 			supplied: "mp3",
@@ -115,7 +116,7 @@ let App = React.createClass({
     }
 });
 
-let Root = React.createClass({
+let Root = createReactClass({
 	render() {
 	    return (
 		    <Router history={hashHistory}>
